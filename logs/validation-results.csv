@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"483 accepted records with no invalid dates, missing prices or exact duplicates",483 records accepted; all cleaning checks passed,PASS,T01 notebook assertions and output
+T02,Missing or empty input,Empty dataset should be rejected,ValueError: Input dataset is empty,PASS,T02 empty dataset test output
+T03,Constraint violation,Invalid date and missing unit price should be detected,Invalid date; Missing unit_price detected,PASS,T03 synthetic constraint violation test output
