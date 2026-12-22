@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Net sales=1000, cost=600, gross profit=400, return rate=50%","Net sales=1000, cost=600, gross profit=400, return rate=50.0%",PASS,Notebook Test 1 output; synthetic test data
+T02,Empty input,"Zero records; zero net sales, cost and gross profit","Records=0, net sales=0.0, cost=0.0, gross profit=0.0",PASS,Notebook Test 2 output; empty DataFrame
+T03,Negative quantity constraint,Negative quantity rejected with ValueError,Negative quantity rejected with ValueError,PASS,Notebook Test 3 output; invalid synthetic test data
